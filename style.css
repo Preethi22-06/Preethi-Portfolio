@@ -1,0 +1,184 @@
+/* =========================
+   RESET & BASE
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f5f7fa, #e4ecf7);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+    height: 40vh;
+    background: linear-gradient(120deg, #667eea, #764ba2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    border-bottom-left-radius: 60px;
+    border-bottom-right-radius: 60px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    letter-spacing: 1px;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* =========================
+   CARD SECTIONS
+========================= */
+.card {
+    background: #ffffff;
+    width: 80%;
+    margin: 30px auto;
+    padding: 26px;
+    border-radius: 18px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+/* Section Headings */
+.card h2 {
+    margin-bottom: 14px;
+    color: #5a4fcf;
+    font-size: 22px;
+}
+
+/* =========================
+   TECHNICAL SKILLS (BULLET)
+========================= */
+.skills-list {
+    margin-left: 20px;
+}
+
+.skills-list li {
+    margin: 8px 0;
+    font-size: 15px;
+    color: #333;
+}
+
+/* =========================
+   CERTIFICATES
+========================= */
+.certificates {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.cert {
+    flex: 1;
+    min-width: 220px;
+    background: #f8f9ff;
+    padding: 18px;
+    border-left: 5px solid #5a4fcf;
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cert h3 {
+    color: #5a4fcf;
+    margin-bottom: 6px;
+    font-size: 18px;
+}
+
+.cert p {
+    font-size: 14px;
+    color: #444;
+}
+
+.cert:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.08);
+}
+
+/* =========================
+   PROFILES
+========================= */
+.profiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.profile-card {
+    background: linear-gradient(135deg, #eef0ff, #f9faff);
+    padding: 22px;
+    border-radius: 16px;
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+    box-shadow: 0 10px 22px rgba(0,0,0,0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-card h3 {
+    color: #5a4fcf;
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.profile-card p {
+    font-size: 14px;
+    color: #555;
+}
+
+.profile-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+}
+
+/* =========================
+   CONTACT
+========================= */
+.contact p {
+    margin: 6px 0;
+    font-size: 15px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #555;
+    font-size: 14px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+@media (max-width: 768px) {
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .card {
+        width: 92%;
+    }
+
+    .certificates {
+        flex-direction: column;
+    }
+}
